@@ -2,6 +2,17 @@
 
 Arcobaleno Research · published 13 November 2026 · MIT licence (`LICENSE.txt`)
 
+## Note, 23 November 2026: the "[CLEAN]" line in the data reports says too much
+
+Each `data/*/report.txt` ends with a "[CLEAN]" line that says "sources agree". That line was fixed text: it printed even
+when no second source had been checked. For the vaults on Arbitrum there was no second endpoint, and the Morpho check only
+applies to Morpho vaults, so read the lines above it instead: Gauntlet Core was checked against Morpho's own figures
+(114 of 114 dates match); Maple was re-read from a second Ethereum endpoint (13 of 13 blocks identical); Aave and Spark
+rest on one reading of the chain. The numbers don't change. Our tool now names only the checks that actually ran, from
+the October check onward. The files here are left as they were run. Found by Manoj Kumar Desai (M-connectDAO Research)
+in his independent rerun of this package. He also noted that the compounded rate came after the rule was written: under
+the two formulas written in `PREREG.md` before the rebuild, every verdict comes out the same (`score_lines.py`).
+
 ## Correction, 19 November 2026 (version 2)
 
 The report calls its rates an **APY**, which is a compounded rate. Our first version used the simple yearly rate. With the
