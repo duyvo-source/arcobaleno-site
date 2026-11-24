@@ -2,6 +2,14 @@
 
 Arcobaleno Research · published 13 November 2026 · MIT licence (`LICENSE.txt`)
 
+## Note, 24 November 2026: a missing file, now added
+
+`oc1_vault_return.py` needs `oc_crosscheck.py` for its last step (comparing our reading with Morpho's or Lagoon's own
+figures), and that file was not in the package. Re-reading the chain with the command under "How to run it" therefore
+stopped with an error at the very end. It is added now, unchanged from the copy we ran; with it, the tool's own
+selftest passes 22 of 22. Nothing else changed: the data, the scores and every number in the report are the same, and the
+scoring scripts never needed this file. We found it ourselves, re-running the tool for the October check.
+
 ## Note, 23 November 2026: the "[CLEAN]" line in the data reports says too much
 
 Each `data/*/report.txt` ends with a "[CLEAN]" line that says "sources agree". That line was fixed text: it printed even
@@ -76,7 +84,7 @@ To re-read the chain yourself (a few minutes per vault on free endpoints):
 
 | File | What it does |
 |---|---|
-| [`oc1_vault_return.py`](oc1_vault_return.py), [`ocrpc.py`](ocrpc.py) | Reads a vault's share price every day and writes `series.csv` |
+| [`oc1_vault_return.py`](oc1_vault_return.py), [`ocrpc.py`](ocrpc.py), [`oc_crosscheck.py`](oc_crosscheck.py) | Reads a vault's share price every day and writes `series.csv`; the last file compares it with Morpho's own figures |
 | [`score_lines.py`](score_lines.py), [`score_sep.py`](score_sep.py) | Compare our 30-day rates with the report's, under the rule in `PREREG.md` |
 | [`headline.py`](headline.py) | The ~190 bps, with and without USDai (version 1, simple rate) |
 | [`compounded.py`](compounded.py) | Version 2: every line and the headline with the compounded rate |
