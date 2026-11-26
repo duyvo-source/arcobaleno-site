@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every check we have published — Arcobaleno Research</title>
+<meta name="description" content="Every treasury check Arcobaleno Research has published: what the manager reported, what the blockchain shows, whether it holds up, with the report and the scripts to re-run it.">
+<link rel="canonical" href="https://arcobaleno.cloud/checks/">
+<meta name="theme-color" content="#FFFFFF">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Arcobaleno Research">
+<meta property="og:url" content="https://arcobaleno.cloud/checks/">
+<meta property="og:title" content="Every check we have published — Arcobaleno Research">
+<meta property="og:description" content="Every treasury check Arcobaleno Research has published: what the manager reported, what the blockchain shows, whether it holds up, with the report and the scripts to re-run it.">
+<meta property="og:image" content="https://arcobaleno.cloud/card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Arcobaleno Research — Know the number is real before the money goes in. Independent checks, fixed scope, fixed price.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Every check we have published — Arcobaleno Research">
+<meta name="twitter:description" content="Every treasury check Arcobaleno Research has published: what the manager reported, what the blockchain shows, whether it holds up, with the report and the scripts to re-run it.">
+<meta name="twitter:image" content="https://arcobaleno.cloud/card.png">
+<meta name="twitter:image:alt" content="Arcobaleno Research — Know the number is real before the money goes in. Independent checks, fixed scope, fixed price.">
+
+<link rel="preload" href="/fonts/Archivo-latin-8f704806.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/SourceSerif4-latin-f2ea9c12.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/IBMPlexMono-latin-01d28544.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Self-hosted webfonts — vendored by fetch_fonts.py, inlined by build_site.py. Do not edit here. */
+/* Vendored from Google Fonts by fetch_fonts.py. Do not hand-edit.
+   Families: Archivo, Source Serif 4, IBM Plex Mono — all SIL OFL 1.1.
+   Subsets kept: latin, latin-ext.
+   url() is a BARE FILENAME, because CSS resolves url() against the
+   STYLESHEET, not the document. That makes this file work unchanged whether it is
+   linked as fonts/fonts.css (card.html, over file://) or inlined into a page head
+   with the paths rewritten to /fonts/... (build_site.py). */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/fonts/Archivo-latin-ext-ff4f17d2.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/fonts/Archivo-latin-8f704806.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/fonts/Archivo-latin-ext-ff4f17d2.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/fonts/Archivo-latin-8f704806.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/fonts/Archivo-latin-ext-ff4f17d2.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/fonts/Archivo-latin-8f704806.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/IBMPlexMono-latin-ext-6bc0f226.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/IBMPlexMono-latin-08949f72.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/IBMPlexMono-latin-ext-6bb06407.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/IBMPlexMono-latin-01d28544.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts/IBMPlexMono-latin-ext-32057cf5.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts/IBMPlexMono-latin-0d1f0b8d.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/SourceSerif4-italic-latin-ext-8b8269fb.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/SourceSerif4-italic-latin-09147e39.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/SourceSerif4-latin-ext-155f6e70.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/SourceSerif4-latin-f2ea9c12.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts/SourceSerif4-latin-ext-155f6e70.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts/SourceSerif4-latin-f2ea9c12.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+
+<!-- Webfonts are self-hosted; build_site.py inlines fonts/fonts.css here. -->
+
+<style>
+  :root{
+    --paper:#FFFFFF;
+    --raised:#F6F6F8;
+    --ink:#17171B;
+    --muted:#5E5E66;
+    --faint:#8A8A92;
+    --rule:#E3E3E8;
+    --rule-strong:#C9C9D0;
+    --wrong:#A6321E;
+    --wrong-bg:#F3E2DE;
+    --right:#1B5849;
+    --right-bg:#DDE9E4;
+    --near:#7F560A;--near-bg:#F6ECD6;
+    --sig:#C8236A;--sig-bg:#FBE1EC;
+    --shadow:0 1px 0 rgba(22,25,26,.06);
+    --display:"Archivo","Helvetica Neue",Arial,sans-serif;
+    --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+    --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  }
+
+  *{box-sizing:border-box}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--body);
+    font-size:17px;
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+  .col{max-width:660px}
+
+  /* ---------- masthead ---------- */
+  header.mast{border-bottom:2px solid var(--ink);padding:56px 0 22px}
+  .eyebrow{
+    font-family:var(--mono);font-size:11.5px;font-weight:500;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+    display:flex;flex-wrap:wrap;gap:10px 18px;align-items:baseline;
+  }
+  .eyebrow .dot{color:var(--rule-strong)}
+  /* The separator is a flex item in its own right, so when the eyebrow wraps it can be left
+     stranded at the end of line one -- "INDEPENDENT CHECKS /" with the rest underneath. Below
+     this width the two phrases stack, at which point the separator has nothing to separate, so
+     it is removed rather than left dangling. */
+  @media (max-width:34rem){
+    .eyebrow{flex-direction:column;gap:4px;align-items:flex-start}
+    .eyebrow .dot{display:none}
+  }
+  h1{
+    font-family:var(--display);font-weight:800;
+    font-size:clamp(2.6rem,7vw,4.6rem);
+    line-height:.98;letter-spacing:-.028em;
+    margin:20px 0 0;text-wrap:balance;
+  }
+  .standfirst{
+    font-size:clamp(1.12rem,2.1vw,1.32rem);
+    line-height:1.5;color:var(--muted);
+    margin:20px 0 0;max-width:34em;text-wrap:pretty;
+  }
+  .standfirst strong{color:var(--ink);font-weight:600}
+
+  /* ---------- the offer, stated before the proof ---------- */
+  .offer{margin:30px 0 0;border:1px solid var(--rule-strong);background:var(--raised);max-width:52em}
+  .offer-steps{list-style:none;margin:0;padding:0;display:grid;gap:0}
+  .offer-steps li{padding:15px 20px;font-size:1.02rem;line-height:1.5;color:var(--ink);border-bottom:1px solid var(--rule)}
+  .offer-steps li:last-child{border-bottom:0}
+  .offer-steps span{display:block;font-family:var(--mono);font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin-bottom:3px}
+  .offer-meta{margin:0;border-top:1px solid var(--rule-strong);background:var(--paper);font-family:var(--mono);font-size:13px;line-height:1.6;color:var(--muted);padding:12px 20px}
+  .offer-meta strong{color:var(--ink);font-weight:600}
+  .hero-meta{margin:22px 0 0;padding:0;border:0;background:none}
+  .hero-aud{margin:26px 0 0;max-width:34em;font-size:1.04rem;line-height:1.55;color:var(--muted)}
+  .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin:26px 0 0}
+  .hero-cta-note{font-family:var(--mono);font-size:12px;line-height:1.6;color:var(--faint);flex:1 1 19em;max-width:30em}
+  @media (min-width:680px){
+    .offer-steps{grid-template-columns:repeat(3,1fr)}
+    .offer-steps li{border-bottom:0;border-right:1px solid var(--rule)}
+    .offer-steps li:last-child{border-right:0}
+  }
+
+  /* ---------- the seven deeper findings, folded away ---------- */
+  .more-cases{margin-top:8px;border-top:1px solid var(--rule)}
+  .more-cases>summary{list-style:none;cursor:pointer;padding:17px 2px;font-family:var(--mono);font-size:13px;font-weight:600;line-height:1.5;letter-spacing:.02em;color:var(--sig);display:flex;gap:10px;align-items:baseline}
+  .more-cases>summary::-webkit-details-marker{display:none}
+  .more-cases>summary:hover,.more-cases>summary:focus-visible{color:var(--ink)}
+  .more-cases>summary .chev{transition:transform .15s ease;font-size:15px}
+  .more-cases[open]>summary{color:var(--muted);border-bottom:1px solid var(--rule)}
+  .more-cases[open]>summary .chev{transform:rotate(90deg)}
+
+  /* ---------- the signature device ---------- */
+  .correction{
+    display:grid;grid-template-columns:1fr auto 1fr;
+    align-items:stretch;gap:0;
+    border:1px solid var(--rule-strong);
+    background:var(--raised);
+    margin:26px 0;
+    overflow:hidden;
+  }
+  .correction > div{padding:16px 20px;min-width:0}
+  .corr-label{
+    font-family:var(--mono);font-size:10.5px;font-weight:600;
+    letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:7px;
+  }
+  .corr-val{
+    font-family:var(--mono);font-size:clamp(1.15rem,2.6vw,1.55rem);
+    font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums;
+    overflow-wrap:break-word;
+  }
+  .corr-note{font-size:14px;line-height:1.45;color:var(--muted);margin-top:6px}
+  .corr-published{background:var(--wrong-bg)}
+  .corr-published .corr-val{color:var(--wrong)}
+  .corr-actual{background:var(--right-bg)}
+  .corr-actual .corr-val{color:var(--right)}
+  .corr-arrow{
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--mono);font-size:17px;color:var(--faint);
+    padding:0 12px;border-left:1px solid var(--rule-strong);
+    border-right:1px solid var(--rule-strong);background:var(--raised);
+  }
+  @media (max-width:640px){
+    .correction{grid-template-columns:1fr}
+    /* rotating this box rotated its background and borders too, laying a tall white bar
+       across both panels and hiding the numbers. Swap the glyph instead of turning the box. */
+    .corr-arrow{
+      border-left:none;border-right:none;
+      border-top:1px solid var(--rule-strong);border-bottom:1px solid var(--rule-strong);
+      padding:7px 0;transform:none;font-size:0;
+    }
+    .corr-arrow::before{content:"\2193";font-size:16px}
+  }
+
+
+
+  /* ---------- wordmark: the check and the ring ---------- */
+  /* A check whose vertex is held inside the ring and whose long arm carries on past it: the
+     claim is not just stamped, it is followed past the edge of what was presented.
+     Palette is "blue, five steps" — one hue, five values. The mark draws in step 3 only;
+     all five are declared so the scale is documented and swappable in one place. */
+  :root{
+    --mark1:#0E2C4A; --mark2:#15477B; --mark3:#1C639E; --mark4:#3C88C2; --mark5:#6FB2E0;
+  }
+  .brand{display:flex;align-items:center;gap:13px;margin-bottom:20px;text-decoration:none}
+  .brand .mark{display:block;height:30px;width:auto;flex:none}
+  .brand-name{
+    font-family:var(--display);font-weight:800;font-size:1.06rem;
+    letter-spacing:-.012em;color:var(--ink);white-space:nowrap;
+  }
+  a.brand:focus-visible{outline:2px solid var(--sig);outline-offset:4px}
+  /* The ring is deliberately broken where the check crosses it, so the stroke reads as passing
+     THROUGH rather than over. The gap stops being visible below about 24px, where the mark
+     degrades to a check simply crossing a ring — which is the intended fallback, not a defect. */
+  .mark .ring,
+  .mark .chk{fill:none;stroke:var(--mark3);stroke-width:2.6}
+  .mark .chk{stroke-linecap:round;stroke-linejoin:round}
+
+  /* ---------- sections ---------- */
+  section{padding:52px 0}
+  .section-rule{border-top:1px solid var(--rule)}
+  h2{
+    font-family:var(--display);font-weight:700;
+    font-size:clamp(1.5rem,3.2vw,2rem);letter-spacing:-.02em;
+    line-height:1.14;margin:0 0 14px;text-wrap:balance;
+  }
+  h3{
+    font-family:var(--display);font-weight:600;
+    font-size:1.16rem;letter-spacing:-.01em;
+    margin:30px 0 8px;text-wrap:balance;
+  }
+  p{margin:0 0 15px}
+  .lede{font-size:1.08rem;color:var(--muted);max-width:36em}
+  strong{font-weight:600}
+  em{font-style:italic}
+  code,.m{font-family:var(--mono);font-size:.87em;font-variant-numeric:tabular-nums}
+  a{color:var(--ink);text-decoration-color:var(--sig);text-decoration-thickness:2px;text-underline-offset:3px}
+  a:hover{color:var(--sig)}
+  mark.sig{background:linear-gradient(transparent 60%,var(--sig-bg) 60%);color:inherit;padding:0 .04em}
+  a:focus-visible{outline:2px solid var(--sig);outline-offset:3px;border-radius:2px}
+
+  /* ---------- case entries ---------- */
+  .case{border-top:1px solid var(--rule)}
+  .case:first-of-type{border-top:2px solid var(--ink)}
+  .case > details > summary{
+    cursor:pointer;list-style:none;padding:20px 30px 20px 0;position:relative;
+  }
+  .case > details > summary::-webkit-details-marker{display:none}
+  .case > details > summary:hover .case-h2,
+  .case > details > summary:focus-visible .case-h2{text-decoration:underline}
+  .case > details > summary:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+  .case > details[open] > summary{padding-bottom:8px}
+  .case-body{padding:0 0 34px}
+  .case-head{
+    display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline;
+  }
+  .case-no{
+    font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.1em;
+    color:var(--faint);flex:0 0 auto;
+  }
+  /* pinned top-right rather than flexed to the end of the line: at phone width the headline
+     wraps and a margin-left:auto chevron drops onto a line of its own. */
+  .case-chev{
+    position:absolute;right:0;top:22px;
+    font-family:var(--mono);font-size:16px;
+    color:var(--muted);transition:transform .15s ease;line-height:1;
+  }
+  .case > details[open] .case-chev{transform:rotate(45deg)}
+  .case-hint{
+    font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--faint);margin:0 0 4px;
+  }
+  .class-tag{
+    font-family:var(--mono);font-size:10.5px;font-weight:600;
+    letter-spacing:.13em;text-transform:uppercase;
+    color:var(--ink);border:1px solid var(--rule-strong);
+    padding:3px 9px;white-space:nowrap;
+  }
+  /* The case title is an h3 (it belongs to the "Ten findings" section) but is SIZED as the
+     section headings are -- the visual weight is right, only the outline level was wrong.
+     These properties are the h2 rule's, restated here so the class carries the look and the
+     tag is free to describe the structure. */
+  .case-h2{
+    font-family:var(--display);font-weight:700;
+    font-size:clamp(1.5rem,3.2vw,2rem);letter-spacing:-.02em;
+    line-height:1.14;text-wrap:balance;
+    margin:0;flex:1 1 22ch;
+  }
+  .verdict{
+    font-family:var(--mono);font-size:12px;letter-spacing:.06em;
+    color:var(--muted);
+  }
+  .why{
+    border-left:3px solid var(--ink);
+    padding:2px 0 2px 18px;margin:20px 0 0;
+    font-size:1.02rem;
+  }
+  .why .tag{
+    display:block;font-family:var(--mono);font-size:10.5px;font-weight:600;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--ink);
+    margin-bottom:5px;
+  }
+  .src{
+    font-family:var(--mono);font-size:11.5px;color:var(--faint);
+    margin-top:16px;line-height:1.6;overflow-wrap:break-word;
+  }
+
+  /* ---------- seed table ---------- */
+  .tbl-scroll{overflow-x:auto;margin:18px 0}
+  table{border-collapse:collapse;font-family:var(--mono);font-size:13.5px;min-width:280px}
+  th,td{
+    text-align:left;padding:7px 22px 7px 0;
+    border-bottom:1px solid var(--rule);
+    font-variant-numeric:tabular-nums;white-space:nowrap;
+  }
+  th{
+    font-size:10.5px;font-weight:600;letter-spacing:.13em;
+    text-transform:uppercase;color:var(--muted);
+  }
+
+  /* ---------- tiers ---------- */
+  .tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(232px,1fr));gap:1px;background:var(--rule-strong);border:1px solid var(--rule-strong);margin-top:26px}
+  .tier{background:var(--raised);padding:22px 20px;display:flex;flex-direction:column;gap:9px}
+  .tier-name{font-family:var(--display);font-weight:700;font-size:1.1rem}
+  .tier-price{font-family:var(--mono);font-weight:600;font-size:1.5rem;color:var(--ink);font-variant-numeric:tabular-nums}
+  .tier-scope{font-size:14.5px;line-height:1.5;color:var(--muted);flex:1}
+  .needs{margin-top:26px;padding:20px 22px;border:1px solid var(--rule-strong);background:var(--raised)}
+  .needs h3{margin:0 0 10px}
+  ol.needs-list{margin:0;padding-left:22px;display:grid;gap:6px}
+  ol.needs-list li{font-size:15.5px;line-height:1.5}
+  .needs-more{margin:12px 0 0;font-size:14.5px;color:var(--muted)}
+  a.needs-link{display:flex;align-items:center;gap:18px;margin-top:10px;padding:14px 22px;border:1px solid var(--rule-strong);text-decoration:none;color:var(--ink)}
+  a.needs-link:hover,a.needs-link:focus-visible{background:var(--raised);border-color:var(--sig)}
+  a.needs-link .sc-k{font-family:var(--mono);font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);white-space:nowrap}
+  a.needs-link .sc-t{flex:1;font-size:15px;color:var(--muted)}
+  a.needs-link .arrow{font-family:var(--mono);font-size:20px;color:var(--sig)}
+  @media (max-width:600px){a.needs-link{flex-wrap:wrap;gap:4px 12px} a.needs-link .sc-k{flex:1} a.needs-link .sc-t{flex:1 1 100%;order:2}}
+  /* 2026-11-13 (operator): report cards show only the result and the name; a click opens the summary and the PDF link.
+     Result chip: same word and colour as the PDF's result chip. */
+  details.rep{margin-top:10px;border:1px solid var(--rule-strong)}
+  details.rep>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;padding:14px 22px}
+  details.rep>summary::-webkit-details-marker{display:none}
+  details.rep>summary:hover,details.rep>summary:focus-visible{background:var(--raised)}
+  details.rep>summary:focus-visible{outline:2px solid var(--sig);outline-offset:-2px}
+  details.rep .res{font-family:var(--mono);font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;padding:4px 9px;min-width:11em;text-align:center}
+  details.rep .res.ok{color:var(--right);background:var(--right-bg)}
+  details.rep .res.near{color:var(--near);background:var(--near-bg)}
+  details.rep .sc-k{flex:1;min-width:0;font-family:var(--mono);font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);line-height:1.45}
+  details.rep .more{font-family:var(--mono);font-size:20px;line-height:1;color:var(--sig);transition:transform .15s}
+  details.rep[open] .more{transform:rotate(45deg)}
+  details.rep .rep-body{padding:0 22px 16px;font-size:15px;color:var(--muted)}
+  details.rep .rep-body p{margin:0 0 8px}
+  details.rep .rep-body a{font-family:var(--mono);font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-decoration-skip-ink:none}
+  @media (max-width:600px){details.rep>summary{gap:10px;padding:12px 16px} details.rep .res{min-width:0} details.rep .rep-body{padding:0 16px 14px}}
+  @media (prefers-reduced-motion:reduce){details.rep .more{transition:none}}
+  a.sample-cta{display:flex;align-items:center;gap:18px;margin-top:22px;padding:18px 22px;border:1px solid var(--sig);background:var(--raised);text-decoration:none;color:var(--ink)}
+  a.sample-cta:hover,a.sample-cta:focus-visible{background:var(--sig-bg)}
+  a.sample-cta .sc-k{font-family:var(--mono);font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--sig);white-space:nowrap}
+  a.sample-cta .sc-t{flex:1;font-size:15.5px;line-height:1.45}
+  a.sample-cta .sc-t b{font-weight:600}
+  a.sample-cta .arrow{font-family:var(--mono);font-size:20px;color:var(--sig)}
+  @media (max-width:600px){a.sample-cta{flex-wrap:wrap;gap:6px 12px} a.sample-cta .sc-k{flex:1} a.sample-cta .sc-t{flex:1 1 100%;order:2}}
+  .tier-out{font-family:var(--body);font-weight:600;font-size:15px;line-height:1.4;color:var(--ink)}
+  .tier-days{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);border-top:1px solid var(--rule);padding-top:9px}
+  .tier-note{margin:0;border:1px solid var(--rule-strong);border-top:0;background:var(--raised);color:var(--ink);padding:13px 20px;font-size:14.5px;line-height:1.5}
+
+  /* ---------- checklist ---------- */
+  ol.checks{list-style:none;padding:0;margin:22px 0 0;counter-reset:c;display:grid;gap:1px;background:var(--rule);border-block:1px solid var(--rule)}
+  ol.checks li{
+    counter-increment:c;background:var(--paper);
+    padding:13px 0 13px 44px;position:relative;font-size:15.5px;line-height:1.5;
+  }
+  ol.checks li::before{
+    content:counter(c,decimal-leading-zero);
+    position:absolute;left:0;top:13px;
+    font-family:var(--mono);font-size:11.5px;font-weight:600;
+    color:var(--faint);letter-spacing:.06em;
+  }
+  ol.checks b{font-weight:600}
+
+  /* ---------- common thread ---------- */
+  .thread{background:var(--raised);border:1px solid var(--rule-strong);padding:30px 28px}
+  ul.thread-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:11px}
+  ul.thread-list li{display:flex;gap:13px;align-items:baseline;font-size:15.5px;line-height:1.5}
+  ul.thread-list .k{
+    font-family:var(--mono);font-size:11px;font-weight:600;color:var(--muted);
+    letter-spacing:.08em;white-space:nowrap;padding-top:2px;
+  }
+
+  /* ---------- close ---------- */
+  .close{border-top:2px solid var(--ink);padding:46px 0 68px}
+  .close h2{font-size:clamp(1.7rem,3.6vw,2.3rem)}
+  .contact-block{
+    display:flex;flex-wrap:wrap;align-items:center;gap:18px 26px;
+    border:1px solid var(--rule-strong);background:var(--raised);
+    padding:22px 24px;margin-top:28px;
+  }
+  .contact-who{font-family:var(--mono);font-size:13px;color:var(--muted);line-height:1.75;flex:1 1 15em}
+  .contact-who b{display:block;font-family:var(--display);font-size:1.05rem;font-weight:700;color:var(--ink);letter-spacing:-.01em;margin-bottom:2px}
+  a.mailto{
+    display:inline-flex;align-items:baseline;gap:10px;
+    font-family:var(--mono);font-size:clamp(.95rem,2.2vw,1.12rem);font-weight:600;
+    color:var(--paper);background:var(--sig);
+    padding:13px 20px;text-decoration:none;
+    border:1px solid var(--sig);white-space:nowrap;
+    transition:background .12s ease,color .12s ease;
+  }
+  a.mailto .arrow{font-weight:400;opacity:.75}
+  a.mailto:hover,a.mailto:focus-visible{background:var(--paper);color:var(--sig)}
+  a.mailto:focus-visible{outline:2px solid var(--sig);outline-offset:3px}
+  .contact-note{
+    font-family:var(--mono);font-size:12px;color:var(--faint);
+    margin-top:14px;line-height:1.7;
+  }
+  .disclaimer{
+    font-family:var(--mono);font-size:11.5px;color:var(--faint);
+    line-height:1.7;margin-top:30px;padding-top:16px;
+    border-top:1px solid var(--rule);max-width:60em;
+  }
+  /* The entity line. Added 2026-09-22, the day the Bronnoysund name change landed -- until then
+     this page named no legal person at all, which is the one thing a prospect's finance team
+     looks for before they can raise a PO. Deliberately NOT bordered: it reads as the last line
+     of the disclaimer block, not as a second footer. */
+  .entity{
+    font-family:var(--mono);font-size:11.5px;color:var(--faint);
+    line-height:1.7;margin-top:14px;max-width:60em;
+  }
+  .entity b{color:var(--muted);font-weight:600}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+  /* ---------- wordmark (2026-10-02): ARCOBALENO over RESEARCH, check on the right ----------
+     Source Serif 600 capitals at equal ink width. Ratios measured on the H2 lockup
+     (funding/forensics/linkedin/wordmark/): top = .4348 x the bottom size, top tracking .5913em,
+     bottom .06em. The check's 1.372em height was measured so its ink spans both lines exactly. */
+  .wordmark{display:inline-flex;flex-direction:column;align-items:flex-start;font-family:var(--body);
+    font-weight:600;text-transform:uppercase;color:var(--ink);font-size:1.75rem;line-height:1}
+  .wordmark .wm-a{font-size:.4348em;letter-spacing:.5913em;margin-left:.075em;margin-right:-.5913em;
+    margin-bottom:.35em;color:var(--muted)}
+  .wordmark .wm-r{letter-spacing:.06em;margin-right:-.06em;line-height:.86}
+  .brand:has(.mark-after){gap:18px}
+  .brand svg.mark.mark-after{display:block;align-self:center;height:calc(1.75rem * 1.372);width:auto;flex:none}
+  .brand svg.mark-after .ring,.brand svg.mark-after .chk{stroke-width:2.0}
+
+  /* Closing contact box (2026-10-02): the header wordmark again, smaller, with one label line. */
+  .contact-who .cb-row{display:flex;align-items:center;gap:14px}
+  .contact-who .cb-wm{font-size:1.35rem}
+  .contact-who .cb-mascot{display:block;width:64px;height:64px;flex:none;margin-left:6px}   /* mascot W, 2026-10-27 */
+  .contact-who svg.cb-mark{display:block;height:calc(1.35rem * 1.372);width:auto;flex:none}
+  .contact-who svg.cb-mark .ring,.contact-who svg.cb-mark .chk{fill:none;stroke:var(--mark3);stroke-width:2.0}
+  .contact-who svg.cb-mark .chk{stroke-linecap:round;stroke-linejoin:round}
+  .contact-who .cb-sub{display:block;margin-top:10px;letter-spacing:.14em;text-transform:uppercase;font-size:11.5px}
+
+  /* ---------- click-to-read posts (2026-10-04) ----------
+     A long section folded to its heading and one teaser line. Same pattern on page.html and
+     method.html -- duplicated by design, like the tokens. */
+  .post>summary{list-style:none;cursor:pointer;display:block}
+  .post>summary::-webkit-details-marker{display:none}
+  .post>summary h2{margin-bottom:8px}
+  .post>summary:hover h2,.post>summary:focus-visible h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+  .post>summary:focus-visible{outline:2px solid var(--sig);outline-offset:4px}
+  .post-teaser{display:block;font-size:1.08rem;color:var(--muted);max-width:36em;margin:0}
+  .post-more{display:inline-block;margin-top:12px;font-family:var(--mono);font-size:12.5px;font-weight:600;letter-spacing:.04em;color:var(--sig)}
+  .post-more .when-open{display:none}
+  .post[open] .post-more .when-open{display:inline}
+  .post[open] .post-more .when-closed{display:none}
+  .post[open]>summary .post-teaser{display:none}
+  .thread .post[open]>summary .post-teaser{display:block}
+  .post-teaser b{color:var(--ink);font-weight:600}
+  ul.thread-list a{color:var(--ink);text-decoration:none}
+  ul.thread-list a:hover,ul.thread-list a:focus-visible{color:var(--sig);text-decoration:underline}
+  .post-body{margin-top:18px}
+
+  /* ---------- small folds (2026-10-04): secondary detail tucked under a one-line summary ---------- */
+  .folds{margin:22px 0 26px;border-top:1px solid var(--rule)}
+  details.fold{border-bottom:1px solid var(--rule)}
+  details.fold>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:14px 2px;font-family:var(--display);font-weight:700;font-size:1.02rem;color:var(--ink)}
+  details.fold>summary::-webkit-details-marker{display:none}
+  details.fold>summary::after{content:"+";font-family:var(--mono);font-weight:400;color:var(--muted);transition:transform .15s}
+  details.fold[open]>summary::after{transform:rotate(45deg)}
+  details.fold>summary:hover,details.fold>summary:focus-visible{color:var(--sig)}
+  details.fold>summary:focus-visible{outline:2px solid var(--sig);outline-offset:2px}
+  details.fold>.fold-body{padding:0 2px 16px}
+  details.fold>.fold-body>p:first-child{margin-top:0}
+  /* sample-page style for the findings list (2026-10-04) */
+  .case-h2{font-size:clamp(1.3rem,2.6vw,1.65rem)!important}
+  .case > details > summary{padding:20px 2px!important}
+  .case-sum{display:block;margin-top:6px;color:var(--muted);font-size:15.5px;line-height:1.5;max-width:44em}
+  .case-sum b{color:var(--ink);font-weight:600}
+  .case .post-more{display:inline-block;margin-top:8px;font-family:var(--mono);font-size:12.5px;font-weight:600;letter-spacing:.04em;color:var(--sig)}
+  .case .post-more .when-open{display:none}
+  .case > details[open] .post-more .when-open{display:inline}
+  .case > details[open] .post-more .when-closed{display:none}
+
+  /* phones (2026-10-06): tables shrink to the screen and headings wrap; the wide ones (class
+     "stack") become one block per row, each value labelled with its column heading */
+  @media (max-width:600px){
+    .tbl-scroll table,.tscroll table{min-width:0;width:100%}
+    .tbl-scroll th,.tscroll th,.tbl-scroll td,.tscroll td{white-space:normal}
+    table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+    table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+    table.stack tr{border-bottom:1px solid var(--rule);padding:10px 0}
+    table.stack td{border:0;padding:3px 0}
+    table.stack td[data-label]::before{content:attr(data-label);display:block;margin-top:5px;font-family:var(--mono);
+      font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+    table.stack td:not([data-label]){font-weight:600}
+  }
+
+  /* ---------- brand mark (2026-10-26): the ARC above the wordmark, replacing the check ----------
+     A single-hue arc -- the rainbow (arcobaleno) in one colour -- spanning the A to the O of
+     ARCOBALENO. width:0 + min-width:100% makes it take the wordmark's width without widening it.
+     The flare is white on dark, deep blue on light (a white flare vanishes on the light paper).
+     Favicon is the thick-stroke variant (build_site.py). Mascot D (2026-10-27; C and B before) sits beside the home h1; mascot W sits in the contact box.
+     Decision + assets: assets/mascot-2026-10-26/README.md, DEPLOY.md 2026-10-26. */
+  :root{--arc1:#1590F0;--arc2:#22CFFF;--flare:#0E6FB8}
+  /* 2026-10-27 (operator): arc removed from the pages -- the wordmark alone. Card and favicon keep it. */
+  .arc-lock{display:inline-grid;gap:4px}
+  .arc{display:block;height:auto;width:0;min-width:100%}
+  .brand:has(.arc-lock){margin-bottom:24px}
+  .hero-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(16px,4vw,48px);align-items:center;margin-top:20px}
+  .hero-row h1{margin:0}
+  .hero-mascot{display:block;width:clamp(96px,22vw,240px);height:auto}
+  @media (max-width:34rem){.hero-row{grid-template-columns:minmax(0,1fr) 88px;gap:12px}.hero-mascot{width:88px}}
+  /* Case 02 "Try it" panel (2026-10-27). */
+  :root{--cell:#E6E6EB;--cell-scan:#C9C9D0}
+  .try[hidden]{display:none}
+  .try{border:1px solid var(--rule-strong);background:var(--raised);margin:26px 0 8px;padding:18px 20px 16px;display:grid;gap:14px}
+  .try-label{font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .try-steps{display:flex;flex-wrap:wrap;gap:8px}
+  .try-steps button{font:600 13px/1.2 var(--mono);color:var(--ink);background:transparent;border:1px solid var(--rule-strong);padding:9px 12px;cursor:pointer;text-align:left}
+  .try-steps button .try-n{color:var(--faint);margin-right:6px}
+  .try-steps button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .try-steps button[aria-pressed="true"] .try-n{color:inherit;opacity:.6}
+  .try-steps button:focus-visible{outline:2px solid var(--sig);outline-offset:2px}
+  .try-chart{display:block;width:100%;height:auto}
+  .try-axis{font-family:var(--mono);font-size:12px;line-height:1.5;color:var(--muted)}
+  .try-chart .c{fill:var(--cell);transition:fill .12s}
+  .try-chart .c.scan{fill:var(--cell-scan)}
+  .try-chart .c.bad{fill:var(--wrong)}
+  .try-chart .c.ok{fill:var(--right)}
+  .try-chart .avg{stroke:var(--wrong);stroke-width:2.2;transition:opacity .3s,stroke .3s}
+  .try-chart.s3 .avg{stroke:var(--faint);opacity:.35;stroke-dasharray:6 5}
+  .try-chart .ring{fill:none;stroke:var(--right);stroke-width:2.5;opacity:0;transition:opacity .2s}
+  .try-chart.s2 .ring{opacity:1}
+  .try-chart .flag{opacity:0;transition:opacity .25s}
+  .try-chart.s3 .flag.on{opacity:1}
+  .try-chart .flag line{stroke:var(--wrong);stroke-width:2.5}
+  .try-out{display:grid;gap:4px;min-height:7.2em}
+  .try-big{font-family:var(--mono);font-weight:600;font-size:clamp(1.2rem,3vw,1.5rem);font-variant-numeric:tabular-nums;line-height:1.25}
+  .try-big.wrong{color:var(--wrong)}.try-big.right{color:var(--right)}.try-big.muted{color:var(--ink)}
+  .try-cap{font-size:15.5px;line-height:1.5;color:var(--muted);max-width:40em}
+  .try-cap b{color:var(--ink);font-weight:600}
+  .try-fine{font-family:var(--mono);font-size:11.5px;color:var(--faint);line-height:1.5}
+  @media (prefers-reduced-motion:reduce){.try-chart .c,.try-chart .avg,.try-chart .ring,.try-chart .flag{transition:none}}
+
+  /* ---------- checks page (added 2026-11-26) ---------- */
+  ol.cks{list-style:none;margin:28px 0 0;padding:0;max-width:760px}
+  li.ck{border-top:1px solid var(--rule-strong);padding:22px 0 20px}
+  li.ck:last-child{border-bottom:1px solid var(--rule-strong)}
+  .ck-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+  .ck .res{font-family:var(--mono);font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;padding:4px 9px}
+  .ck .res.ok{color:var(--right);background:var(--right-bg)}
+  .ck .res.near{color:var(--near);background:var(--near-bg)}
+  .ck-date{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:var(--muted)}
+  li.ck h3{margin:12px 0 4px}
+  li.ck p{margin:0 0 8px}
+  .ck-who{color:var(--muted);font-size:15px}
+  .ck-links{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:10px!important}
+  .ck-links a{font-family:var(--mono);font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-decoration-skip-ink:none}
+  .ask{margin-top:44px;max-width:760px;background:var(--raised);border:1px solid var(--rule);padding:26px 28px}
+  .ask h2{margin-top:0}
+  .ask ol{margin:10px 0 16px;padding-left:22px}
+  @media (max-width:600px){.ask{padding:20px 18px}}
+</style>
+<style>
+  /* standalone reset — the Artifact host supplied these; a plain webserver does not */
+  html{color-scheme:light}
+  body{margin:0}
+  img{max-width:100%}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="mast">
+    <a class="brand" href="/">
+      <span class="arc-lock"><span class="wordmark" role="img" aria-label="Arcobaleno Research"><span class="wm-a" aria-hidden="true">Arcobaleno</span><span class="wm-r" aria-hidden="true">Research</span></span></span>
+    </a>
+    <div class="eyebrow">
+      <span>Independent checks</span><span class="dot">/</span>
+      <span>Every check we have published</span>
+    </div>
+    <h1>Every check we have published</h1>
+    <p class="standfirst">
+      A treasury manager reports how the money did. We rebuild the same figures from the blockchain, on our own,
+      and say whether they hold up. <strong>Every check comes with the scripts, so anyone can re-run it.</strong>
+    </p>
+    <p class="offer-meta hero-meta">
+      4 checks so far &middot; newest first &middot; unpaid, done on our own initiative
+    </p>
+  </header>
+
+  <section>
+    <ol class="cks">
+      <li class="ck" id="arbitrum-atm-julaug-2026">
+        <div class="ck-head"><span class="res near">Mostly holds</span><span class="ck-date">Published 13 November 2026 &middot; updated 19 November 2026 (yearly yields now shown compounded)</span></div>
+        <h3>Arbitrum treasury, Jul &amp; Aug 2026</h3>
+        <p class="ck-who">Figures reported by Entropy Advisors, the Arbitrum treasury&rsquo;s manager, in its July&ndash;August report.</p>
+        <p>Most stablecoin rates match the chain. About 40 of the ~190 bps above the benchmark come from one position on private terms that nobody outside can check.</p>
+        <p class="ck-links"><a href="/tools/report-arbitrum-atm-julaug-2026.pdf">The 2-page report (PDF) &rarr;</a><a href="/tools/arbitrum-atm-2026/">The scripts &rarr;</a><a href="https://forum.arbitrum.foundation/t/29627" rel="noopener">The forum thread &rarr;</a></p>
+      </li>
+      <li class="ck" id="balancer-winddown-2026">
+        <div class="ck-head"><span class="res ok">Holds</span><span class="ck-date">Published 10 November 2026</span></div>
+        <h3>Balancer wind-down, 18 September 2026</h3>
+        <p class="ck-who">Figures reported by the Balancer forum post &ldquo;Closing the Books on Balancer DAO Owned Assets&rdquo;.</p>
+        <p>The published value per BAL, $0.1579, reproduces. One small vault left off both lists moves it by less than a tenth of a cent.</p>
+        <p class="ck-links"><a href="/tools/report-balancer-winddown-2026.pdf">The 2-page report (PDF) &rarr;</a><a href="/tools/balancer-winddown-2026/">The scripts &rarr;</a><a href="https://forum.balancer.fi/t/7147" rel="noopener">The forum thread &rarr;</a></p>
+      </li>
+      <li class="ck" id="cow-h1-2026">
+        <div class="ck-head"><span class="res ok">Holds</span><span class="ck-date">Published 9 November 2026</span></div>
+        <h3>CoW DAO, H1 2026</h3>
+        <p class="ck-who">Figures reported by kpk, CoW DAO&rsquo;s treasury manager, in its half-year review.</p>
+        <p>KPK&rsquo;s figures hold up. Return above the benchmark, rebuilt from the chain: +0.61 points a year, against +0.57 reported.</p>
+        <p class="ck-links"><a href="/tools/report-cow-h1-2026.pdf">The 2-page report (PDF) &rarr;</a><a href="/tools/cow-h1-2026/">The scripts &rarr;</a><a href="https://forum.cow.fi/t/3533" rel="noopener">The forum thread &rarr;</a></p>
+      </li>
+      <li class="ck" id="ens-h1-2026">
+        <div class="ck-head"><span class="res near">Close</span><span class="ck-date">Published 9 November 2026</span></div>
+        <h3>ENS Endowment, H1 2026</h3>
+        <p class="ck-who">Figures reported by kpk, the ENS Endowment&rsquo;s manager, in its half-year review.</p>
+        <p>The half-year yield reproduces within about 2%. Month by month it doesn&rsquo;t: the gap is mostly March and April, where KPK&rsquo;s own monthly forum updates do match the chain.</p>
+        <p class="ck-links"><a href="/tools/report-ens-h1-2026.pdf">The 2-page report (PDF) &rarr;</a><a href="/tools/ens-h1-2026/">The scripts &rarr;</a><a href="https://discuss.ens.domains/t/22358" rel="noopener">The forum thread &rarr;</a></p>
+      </li>
+    </ol>
+
+    <div class="ask" id="ask">
+      <h2>Ask for a check</h2>
+      <p>Seen a figure in a DAO report that you&rsquo;d like checked? Send us:</p>
+      <ol>
+        <li>the link to the report or forum post,</li>
+        <li>which figure you mean, and</li>
+        <li>why you doubt it, if you do.</li>
+      </ol>
+      <p>We&rsquo;ll tell you whether it can be rebuilt from public data. If a DAO wants checks done for it,
+        the fixed prices are on the <a href="/#dao">home page</a>.</p>
+      <a class="mailto" href="mailto:dvt@arcobaleno.cloud?subject=A%20figure%20to%20check">dvt@arcobaleno.cloud <span class="arrow">&rarr;</span></a>
+    </div>
+
+    <p class="disclaimer" style="margin-top:40px;max-width:760px">
+      These checks say whether published figures can be rebuilt from public data. They are not investment advice
+      and not an opinion on how any manager or treasury will do in future.
+      <b>Arcobaleno Research</b> is a trading name of ARCOBALENO RESEARCH VO, org. nr. 918&nbsp;838&nbsp;120, Oslo, Norway.
+    </p>
+  </section>
+
+</div>
+</body>
+</html>
